@@ -1,0 +1,9 @@
+# Compiled Maven build output
+target/
+*.class
+
+# Local SQLite database file (created automatically when the app runs)
+*.db
+
+# NetBeans private cache
+nbproject/private/
